@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797580634|9177428';
+const CACHE_VERSION = '1797647991|4950806';
 /** @type {string} */
 const CACHE_PREFIX = 'Foundry Carnage-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;

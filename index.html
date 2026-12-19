@@ -93,7 +93,7 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <link rel="manifest" href="index.manifest.json">
-<meta name="apple-mobile-web-app-capable" content="yes" /><style>html,body{background:#05080d;touch-action:none;overscroll-behavior:none;}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" /><meta name="apple-mobile-web-app-capable" content="yes" /><meta name="mobile-web-app-capable" content="yes" /><meta name="theme-color" content="#05080d" /><style>html,body{margin:0;padding:0;width:100vw;height:100dvh;overflow:hidden;background:#05080d;touch-action:none;overscroll-behavior:none;}#rotate-guard{display:none;position:fixed;inset:0;z-index:99999;background:rgba(5,8,13,0.97);color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:24px;}#rotate-guard .rg-icon{width:64px;height:104px;border:4px solid #22d3ee;border-radius:12px;animation:rg-spin 2.2s ease-in-out infinite;position:relative;}#rotate-guard .rg-icon:after{content:'';position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:14px;height:4px;border-radius:2px;background:#22d3ee;}@keyframes rg-spin{0%,20%{transform:rotate(0deg);}55%,80%{transform:rotate(90deg);}100%{transform:rotate(90deg);}}#rotate-guard h2{margin:0;font-size:22px;color:#22d3ee;letter-spacing:0.06em;}#rotate-guard p{margin:0;font-size:15px;color:#cbd5e1;max-width:280px;line-height:1.45;}#rotate-guard button{margin-top:8px;padding:10px 20px;border:1px solid #475569;border-radius:8px;background:#0f172a;color:#e2e8f0;font-size:13px;font-weight:600;}@media (orientation:portrait) and (max-width:900px){#rotate-guard:not(.dismissed){display:flex;}}</style><script>document.addEventListener('DOMContentLoaded',function(){var el=document.createElement('div');el.id='rotate-guard';el.innerHTML='<div class="rg-icon"></div><h2>FOUNDRY CARNAGE</h2><p>Tourne ton t&eacute;l&eacute;phone en <strong>mode paysage</strong> pour jouer confortablement.</p><button type="button">Continuer quand m&ecirc;me</button>';el.querySelector('button').addEventListener('click',function(){el.classList.add('dismissed');});document.body.appendChild(el);});</script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -112,7 +112,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":510032,"index.wasm":37741490},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":510992,"index.wasm":37741490},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
